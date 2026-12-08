@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**Ryanhdyt44/Ryanhdyt44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Ryan Hdyt** — **Banten Cyber Hunter** 🛡️
 
-Here are some ideas to get you started:
+💀 Hacking systems before the criminals do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Breaking things legally
+
+🔍 Security Researcher — Bug Bounty Hunter (Blockchain & Crypto Security)
+
+## 🌐 Portfolio
+
+**https://ryanmahrez44.netlify.app**
+
+## 🛠️ Skills
+
+- Smart Contract Auditing
+- L1 Node & Consensus
+- Wallet Security & Applied Crypto
+- Web2 / API & Supply Chain
+- Rust & Go Review · Foundry · On-Chain Analysis
+- Report Writing
+
+## 📫 Reach me
+
+- X: @Ryanmahrez44
+- Telegram: @Ryanmahrez44
+- Email: ryanmahrezzzz@gmail.com
