@@ -1,11 +1,9 @@
 # Hi there 👋
 
-I'm **Ryan Hdyt** — **Banten Cyber Hunter** 🛡️
+I'm **Ryan Mahrez** — **Banten Cyber Hunter** 🛡️
 
 💀 Hacking systems before the criminals do
-
 🎯 Breaking things legally
-
 🔍 Security Researcher — Bug Bounty Hunter (Blockchain & Crypto Security)
 
 ## 🌐 Portfolio
@@ -23,6 +21,6 @@ I'm **Ryan Hdyt** — **Banten Cyber Hunter** 🛡️
 
 ## 📫 Reach me
 
-- X: @Ryanmahrez44
-- Telegram: @Ryanmahrez44
+- X: [@Ryanmahrez44](https://x.com/Ryanmahrez44)
+- Telegram: [@Ryanmahrez44](https://t.me/Ryanmahrez44)
 - Email: ryanmahrezzzz@gmail.com
